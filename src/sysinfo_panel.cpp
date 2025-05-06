@@ -24,6 +24,7 @@ LV_IMG_DECLARE(back);
 std::vector<std::string> SysInfoPanel::log_levels = {
   "trace",
   "debug",
+  "warn",
   "info"
 };
 
@@ -33,6 +34,7 @@ std::vector<std::string> SysInfoPanel::themes = {
   "green",
   "purple",
   "pink",
+  "orange",
   "yellow"
 };
 
