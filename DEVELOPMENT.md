@@ -45,15 +45,19 @@ To build guppyscreen for Mipsel (Ingenic X2000E) - specific to the K1 SoC, you w
 
 Clone the guppyscreen repo (and submodules) and apply a couple of patches locally.
 
-1. `git clone --recursive https://github.com/ballaswag/guppyscreen && cd guppyscreen`
-2. `(cd lv_drivers/ && git apply ../patches/0001-lv_driver_fb_ioctls.patch)`
-3. `(cd spdlog/ && git apply ../patches/0002-spdlog_fmt_initializer_list.patch)`
+`git clone --recursive https://github.com/bferrarese/guppyscreen-tata`
+`cd guppyscreen-tata`
+`source setenv.sh`
+`cd lv_drivers && git apply ../patches/0001-lv_driver_fb_ioctls.patch`
+`cd spdlog/ && git apply ../patches/0002-spdlog_fmt_initializer_list.patch`
+`cd lvgl/ && git apply ../patches/0003-lvgl-dpi-text-scale.patch`
 
 ### Mipsel (Ingenic X2000E) - specific to the K1 SoC
 Building for the K1/Max
 
 1. `export CROSS_COMPILE=mips-linux-gnu-`
 2. `make clean && make -j$(nproc) build`
+3. `make strip`
 
 After an initial `make build`, you can make changes to src guppy files and then use `make` to compile the files that need compiling.
 
