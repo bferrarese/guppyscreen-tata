@@ -127,7 +127,7 @@ void Config::init(std::string config_path, const std::string thumbdir) {
   auto &rotate = data["/display_rotate"_json_pointer];
   if (rotate.is_null()) {
 #ifdef GUPPY_ROTATE
-    data["/display_rotate"_json_pointer] = 3; // LV_DISP_ROT_270
+    data["/display_rotate"_json_pointer] = 2; // LV_DISP_ROT_270
 #else
     data["/display_rotate"_json_pointer] = 0; // LV_DISP_ROT_0
 #endif
