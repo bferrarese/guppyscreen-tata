@@ -1,7 +1,7 @@
+mips-gcc*
 /*.log
 build/
 *.d
 *.o
 *.a
 /.idea
-mips-gcc*
