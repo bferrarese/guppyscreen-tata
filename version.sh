@@ -1,0 +1,6 @@
+#!/bin/bash
+
+VERSION=`cat ./VERSION`
+VERSION_STR="$VERSION"
+
+echo -n "GUPPYSCREEN_VERSION=$VERSION_STR"

@@ -1,0 +1,8 @@
+mips-gcc*
+/*.log
+build/
+*.d
+*.o
+*.a
+/.idea
+/.vscode
